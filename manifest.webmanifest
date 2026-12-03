@@ -1,0 +1,17 @@
+{
+  "name": "Do Task & Earn",
+  "short_name": "Do Task & Earn",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f7fc",
+  "theme_color": "#6755e8",
+  "description": "Discover tasks, submit your work and earn rewards after verification.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
